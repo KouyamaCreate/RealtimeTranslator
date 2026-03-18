@@ -1,0 +1,9 @@
+.build/
+.swiftpm/
+.venv/
+*.argospkg
+build/
+dist/
+*.spec
+__pycache__/
+.DS_Store

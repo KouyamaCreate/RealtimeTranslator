@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:RealtimeTranslator}",
+            "name": "Debug RealtimeTranslator",
+            "target": "RealtimeTranslator",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug RealtimeTranslator"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:RealtimeTranslator}",
+            "name": "Release RealtimeTranslator",
+            "target": "RealtimeTranslator",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release RealtimeTranslator"
+        }
+    ]
+}
